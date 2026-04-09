@@ -12,7 +12,7 @@ def get_target_folders(md_file):
                 targets.append(clean_line)
     return targets
 
-def clean_files_in_targets(md_config):
+def rename_target_files_to_hyphenated_title_case(md_config):
     target_folders = get_target_folders(md_config)
     
     for folder in target_folders:
@@ -31,4 +31,4 @@ def clean_files_in_targets(md_config):
                             pass
 
 if __name__ == "__main__":
-    clean_files_in_targets("folders.md")
+    rename_target_files_to_hyphenated_title_case("folders.md")
