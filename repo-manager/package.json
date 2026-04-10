@@ -1,0 +1,12 @@
+{
+  "name": "repo-manager",
+  "version": "1.0.0",
+  "description": "Local repo management tool for messing-around",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^28.0.0"
+  }
+}
